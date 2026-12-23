@@ -46,6 +46,7 @@ BuildRequires:  qt5-qttools-linguist
 BuildRequires:  pkgconfig(libvalhalla)
 BuildRequires:  pkgconfig(date)
 BuildRequires:  protobuf-devel
+BuildRequires:  rapidjson-devel
 BuildRequires:  boost-devel >= 1.51
 BuildRequires:  boost-date-time >= 1.51
 BuildRequires:  boost-chrono >= 1.51
